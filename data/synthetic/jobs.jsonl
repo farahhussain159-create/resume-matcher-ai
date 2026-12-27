@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "ML Engineer", "required_skills": ["SQL", "CSS", "Java"], "preferred_skills": ["HTML", "Node.js"], "created_at": "2026-01-27T00:00:00"}
+{"job_id": "J002", "title": "Software Engineer", "required_skills": ["python", "NodeJS", "Node.js"], "preferred_skills": ["Node.js", "Machine Learning"], "created_at": "2026-04-20T00:00:00"}
+{"job_id": "J003", "title": "ML Engineer", "required_skills": ["Java", "Machine Learning", "NodeJS"], "preferred_skills": ["Machine Learning", "Python"], "created_at": "2026-06-07T00:00:00"}
+{"job_id": "J004", "title": "ML Engineer", "required_skills": ["SQL", "Node.js", "Python"], "preferred_skills": ["python", "SQL"], "created_at": "2026-05-12T00:00:00"}
+{"job_id": "J005", "title": "Web Developer", "required_skills": ["React", "Java", "Python"], "preferred_skills": ["Java", "CSS"], "created_at": "2026-01-09T00:00:00"}
+{"job_id": "J006", "title": "ML Engineer", "required_skills": ["Java", "python", "JavaScript"], "preferred_skills": ["React", "NodeJS"], "created_at": "2026-04-09T00:00:00"}
+{"job_id": "J007", "title": "ML Engineer", "required_skills": ["CSS", "Python", "Java"], "preferred_skills": ["React", "Machine Learning"], "created_at": "2026-04-06T00:00:00"}
+{"job_id": "J008", "title": "Web Developer", "required_skills": ["Machine Learning", "python", "Java"], "preferred_skills": ["HTML", "NodeJS"], "created_at": "2026-03-22T00:00:00"}
+{"job_id": "J009", "title": "Data Analyst", "required_skills": ["React", "Node.js", "JavaScript"], "preferred_skills": ["python", "Python"], "created_at": "2026-05-08T00:00:00"}
+{"job_id": "J010", "title": "ML Engineer", "required_skills": ["HTML", "SQL", "React"], "preferred_skills": ["python", "Node.js"], "created_at": "2026-06-30T00:00:00"}
+{"job_id": "J011", "title": "Python Developer", "required_skills": ["Machine Learning", "JavaScript", "Node.js"], "preferred_skills": ["Machine Learning", "JavaScript"], "created_at": "2026-02-04T00:00:00"}
+{"job_id": "J012", "title": "ML Engineer", "required_skills": ["python", "Machine Learning", "Java"], "preferred_skills": ["Machine Learning", "python"], "created_at": "2026-06-20T00:00:00"}
+{"job_id": "J013", "title": "ML Engineer", "required_skills": ["NodeJS", "python", "HTML"], "preferred_skills": ["HTML", "Node.js"], "created_at": "2026-02-10T00:00:00"}
+{"job_id": "J014", "title": "Python Developer", "required_skills": ["React", "Java", "NodeJS"], "preferred_skills": ["HTML", "JavaScript"], "created_at": "2026-02-21T00:00:00"}
+{"job_id": "J015", "title": "Software Engineer", "required_skills": ["Java", "JavaScript", "Machine Learning"], "preferred_skills": ["Python", "NodeJS"], "created_at": "2026-05-27T00:00:00"}
+{"job_id": "J016", "title": "Python Developer", "required_skills": ["NodeJS", "Machine Learning", "HTML"], "preferred_skills": ["Java", "CSS"], "created_at": "2026-01-17T00:00:00"}
+{"job_id": "J017", "title": "Web Developer", "required_skills": ["Node.js", "SQL", "Machine Learning"], "preferred_skills": ["HTML", "SQL"], "created_at": "2026-05-28T00:00:00"}
+{"job_id": "J018", "title": "Web Developer", "required_skills": ["python", "Java", "NodeJS"], "preferred_skills": ["React", "python"], "created_at": "2026-04-30T00:00:00"}
+{"job_id": "J019", "title": "Software Engineer", "required_skills": ["React", "HTML", "NodeJS"], "preferred_skills": ["Java", "HTML"], "created_at": "2026-02-16T00:00:00"}
+{"job_id": "J020", "title": "Software Engineer", "required_skills": ["Java", "SQL", "HTML"], "preferred_skills": ["Python", "python"], "created_at": "2026-02-09T00:00:00"}
+{"job_id": "J021", "title": "ML Engineer", "required_skills": ["Node.js", "Java", "CSS"], "preferred_skills": ["NodeJS", "JavaScript"], "created_at": "2026-05-13T00:00:00"}
+{"job_id": "J022", "title": "ML Engineer", "required_skills": ["Node.js", "python", "React"], "preferred_skills": ["JavaScript", "HTML"], "created_at": "2026-02-02T00:00:00"}
+{"job_id": "J023", "title": "Data Analyst", "required_skills": ["React", "Node.js", "HTML"], "preferred_skills": ["python", "HTML"], "created_at": "2026-06-01T00:00:00"}
+{"job_id": "J024", "title": "Software Engineer", "required_skills": ["CSS", "Java", "React"], "preferred_skills": ["React", "CSS"], "created_at": "2026-03-28T00:00:00"}
+{"job_id": "J025", "title": "Software Engineer", "required_skills": ["CSS", "Python", "React"], "preferred_skills": ["python", "Python"], "created_at": "2026-03-09T00:00:00"}
+{"job_id": "J026", "title": "Web Developer", "required_skills": ["React", "JavaScript", "SQL"], "preferred_skills": ["CSS", "Python"], "created_at": "2026-06-10T00:00:00"}
+{"job_id": "J027", "title": "Web Developer", "required_skills": ["HTML", "Node.js", "CSS"], "preferred_skills": ["Machine Learning", "JavaScript"], "created_at": "2026-03-18T00:00:00"}
+{"job_id": "J028", "title": "Web Developer", "required_skills": ["Machine Learning", "python", "Python"], "preferred_skills": ["Java", "Machine Learning"], "created_at": "2026-05-04T00:00:00"}
+{"job_id": "J029", "title": "ML Engineer", "required_skills": ["Machine Learning", "JavaScript", "NodeJS"], "preferred_skills": ["CSS", "Java"], "created_at": "2026-03-23T00:00:00"}
+{"job_id": "J030", "title": "Software Engineer", "required_skills": ["NodeJS", "SQL", "Java"], "preferred_skills": ["NodeJS", "HTML"], "created_at": "2026-01-28T00:00:00"}
+{"job_id": "J031", "title": "Web Developer", "required_skills": ["NodeJS", "JavaScript", "Machine Learning"], "preferred_skills": ["python", "Node.js"], "created_at": "2026-03-05T00:00:00"}
+{"job_id": "J032", "title": "Software Engineer", "required_skills": ["Java", "python", "Python"], "preferred_skills": ["Node.js", "SQL"], "created_at": "2026-04-18T00:00:00"}
+{"job_id": "J033", "title": "Data Analyst", "required_skills": ["JavaScript", "Java", "NodeJS"], "preferred_skills": ["CSS", "NodeJS"], "created_at": "2026-02-10T00:00:00"}
+{"job_id": "J034", "title": "Web Developer", "required_skills": ["Machine Learning", "HTML", "React"], "preferred_skills": ["Machine Learning", "Node.js"], "created_at": "2026-01-06T00:00:00"}
+{"job_id": "J035", "title": "Data Analyst", "required_skills": ["python", "SQL", "HTML"], "preferred_skills": ["Machine Learning", "JavaScript"], "created_at": "2026-05-30T00:00:00"}
+{"job_id": "J036", "title": "Software Engineer", "required_skills": ["NodeJS", "Python", "CSS"], "preferred_skills": ["Node.js", "Machine Learning"], "created_at": "2026-06-17T00:00:00"}
+{"job_id": "J037", "title": "Python Developer", "required_skills": ["React", "Machine Learning", "Node.js"], "preferred_skills": ["HTML", "Python"], "created_at": "2026-04-21T00:00:00"}
+{"job_id": "J038", "title": "Python Developer", "required_skills": ["Java", "Node.js", "NodeJS"], "preferred_skills": ["SQL", "NodeJS"], "created_at": "2026-04-13T00:00:00"}
+{"job_id": "J039", "title": "Software Engineer", "required_skills": ["Python", "CSS", "HTML"], "preferred_skills": ["JavaScript", "NodeJS"], "created_at": "2026-03-15T00:00:00"}
+{"job_id": "J040", "title": "ML Engineer", "required_skills": ["python", "SQL", "HTML"], "preferred_skills": ["Machine Learning", "HTML"], "created_at": "2026-06-09T00:00:00"}
+{"job_id": "J041", "title": "Web Developer", "required_skills": ["React", "CSS", "python"], "preferred_skills": ["Java", "python"], "created_at": "2026-04-06T00:00:00"}
+{"job_id": "J042", "title": "Software Engineer", "required_skills": ["NodeJS", "HTML", "React"], "preferred_skills": ["Java", "JavaScript"], "created_at": "2026-05-11T00:00:00"}
+{"job_id": "J043", "title": "Data Analyst", "required_skills": ["SQL", "HTML", "Python"], "preferred_skills": ["Python", "React"], "created_at": "2026-03-27T00:00:00"}
+{"job_id": "J044", "title": "Software Engineer", "required_skills": ["Machine Learning", "HTML", "React"], "preferred_skills": ["Java", "CSS"], "created_at": "2026-02-05T00:00:00"}
+{"job_id": "J045", "title": "Software Engineer", "required_skills": ["NodeJS", "CSS", "React"], "preferred_skills": ["Java", "SQL"], "created_at": "2026-03-18T00:00:00"}
+{"job_id": "J046", "title": "Web Developer", "required_skills": ["CSS", "NodeJS", "HTML"], "preferred_skills": ["HTML", "React"], "created_at": "2026-05-25T00:00:00"}
+{"job_id": "J047", "title": "Python Developer", "required_skills": ["Node.js", "Machine Learning", "Python"], "preferred_skills": ["NodeJS", "React"], "created_at": "2026-04-17T00:00:00"}
+{"job_id": "J048", "title": "ML Engineer", "required_skills": ["CSS", "Node.js", "Python"], "preferred_skills": ["CSS", "Machine Learning"], "created_at": "2026-06-17T00:00:00"}
+{"job_id": "J049", "title": "Web Developer", "required_skills": ["CSS", "React", "JavaScript"], "preferred_skills": ["Python", "CSS"], "created_at": "2026-02-13T00:00:00"}
+{"job_id": "J050", "title": "Python Developer", "required_skills": ["HTML", "CSS", "SQL"], "preferred_skills": ["Java", "JavaScript"], "created_at": "2026-05-27T00:00:00"}
+{"job_id": "J051", "title": "Web Developer", "required_skills": ["python", "JavaScript", "Python"], "preferred_skills": ["Machine Learning", "NodeJS"], "created_at": "2026-02-08T00:00:00"}
+{"job_id": "J052", "title": "Web Developer", "required_skills": ["SQL", "JavaScript", "React"], "preferred_skills": ["HTML", "CSS"], "created_at": "2026-01-16T00:00:00"}
+{"job_id": "J053", "title": "Web Developer", "required_skills": ["Java", "HTML", "JavaScript"], "preferred_skills": ["HTML", "NodeJS"], "created_at": "2026-05-15T00:00:00"}
+{"job_id": "J054", "title": "ML Engineer", "required_skills": ["SQL", "NodeJS", "Java"], "preferred_skills": ["Machine Learning", "HTML"], "created_at": "2026-05-20T00:00:00"}
+{"job_id": "J055", "title": "ML Engineer", "required_skills": ["NodeJS", "Node.js", "Machine Learning"], "preferred_skills": ["JavaScript", "React"], "created_at": "2026-05-23T00:00:00"}
+{"job_id": "J056", "title": "Web Developer", "required_skills": ["Node.js", "JavaScript", "React"], "preferred_skills": ["Node.js", "JavaScript"], "created_at": "2026-03-23T00:00:00"}
+{"job_id": "J057", "title": "Python Developer", "required_skills": ["Machine Learning", "NodeJS", "HTML"], "preferred_skills": ["Node.js", "React"], "created_at": "2026-05-27T00:00:00"}
+{"job_id": "J058", "title": "Data Analyst", "required_skills": ["React", "HTML", "SQL"], "preferred_skills": ["SQL", "NodeJS"], "created_at": "2026-03-16T00:00:00"}
+{"job_id": "J059", "title": "ML Engineer", "required_skills": ["Python", "Node.js", "python"], "preferred_skills": ["NodeJS", "Machine Learning"], "created_at": "2026-05-03T00:00:00"}
+{"job_id": "J060", "title": "ML Engineer", "required_skills": ["JavaScript", "React", "HTML"], "preferred_skills": ["Node.js", "HTML"], "created_at": "2026-02-05T00:00:00"}

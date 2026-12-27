@@ -1,0 +1,300 @@
+{"candidate_id": "C001", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C002", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["Java", "python"], "resume_text": "Candidate with skills: Java, python"}
+{"candidate_id": "C003", "city": "Lahore", "years_exp": 8, "raw_skills": ["SQL", "Python", "CSS", "python", "Machine Learning"], "resume_text": "Candidate with skills: SQL, Python, CSS, python, Machine Learning"}
+{"candidate_id": "C004", "city": "Sukkur", "years_exp": 4, "raw_skills": ["Python", "HTML", "JavaScript", "SQL", "python"], "resume_text": "Candidate with skills: Python, HTML, JavaScript, SQL, python"}
+{"candidate_id": "C005", "city": "Sukkur", "years_exp": 5, "raw_skills": ["Java"], "resume_text": "Candidate with skills: Java"}
+{"candidate_id": "C006", "city": "Karachi", "years_exp": 1, "raw_skills": ["Java", "JavaScript", "NodeJS"], "resume_text": "Candidate with skills: Java, JavaScript, NodeJS"}
+{"candidate_id": "C007", "city": "Karachi", "years_exp": 7, "raw_skills": ["python", "NodeJS", "CSS", "Node.js"], "resume_text": "Candidate with skills: python, NodeJS, CSS, Node.js"}
+{"candidate_id": "C008", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["python", "SQL", "React", "Node.js", "CSS"], "resume_text": "Candidate with skills: python, SQL, React, Node.js, CSS"}
+{"candidate_id": "C009", "city": "Islamabad", "years_exp": 1, "raw_skills": ["JavaScript", "python", "Python", "React", "SQL"], "resume_text": "Candidate with skills: JavaScript, python, Python, React, SQL"}
+{"candidate_id": "C010", "city": "Islamabad", "years_exp": 7, "raw_skills": ["python", "SQL"], "resume_text": "Candidate with skills: python, SQL"}
+{"candidate_id": "C011", "city": "Lahore", "years_exp": 4, "raw_skills": ["Java", "NodeJS", "CSS"], "resume_text": "Candidate with skills: Java, NodeJS, CSS"}
+{"candidate_id": "C012", "city": "Lahore", "years_exp": 8, "raw_skills": ["CSS"], "resume_text": "Candidate with skills: CSS"}
+{"candidate_id": "C013", "city": "Sukkur", "years_exp": 4, "raw_skills": ["Java", "Machine Learning"], "resume_text": "Candidate with skills: Java, Machine Learning"}
+{"candidate_id": "C014", "city": "Karachi", "years_exp": 5, "raw_skills": ["JavaScript", "NodeJS", "Python", "React", "SQL"], "resume_text": "Candidate with skills: JavaScript, NodeJS, Python, React, SQL"}
+{"candidate_id": "C015", "city": "Lahore", "years_exp": 7, "raw_skills": ["Node.js", "python", "JavaScript", "NodeJS"], "resume_text": "Candidate with skills: Node.js, python, JavaScript, NodeJS"}
+{"candidate_id": "C016", "city": "Lahore", "years_exp": 3, "raw_skills": ["React", "Machine Learning", "Java", "Node.js"], "resume_text": "Candidate with skills: React, Machine Learning, Java, Node.js"}
+{"candidate_id": "C017", "city": "Lahore", "years_exp": 2, "raw_skills": ["HTML", "Node.js", "SQL", "React", "Java"], "resume_text": "Candidate with skills: HTML, Node.js, SQL, React, Java"}
+{"candidate_id": "C018", "city": "Lahore", "years_exp": 6, "raw_skills": ["Machine Learning", "python", "Python", "CSS", "React"], "resume_text": "Candidate with skills: Machine Learning, python, Python, CSS, React"}
+{"candidate_id": "C019", "city": "Islamabad", "years_exp": 8, "raw_skills": ["python", "SQL", "CSS", "Machine Learning", "Node.js"], "resume_text": "Candidate with skills: python, SQL, CSS, Machine Learning, Node.js"}
+{"candidate_id": "C020", "city": "Karachi", "years_exp": 8, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C021", "city": "Islamabad", "years_exp": 6, "raw_skills": ["React", "NodeJS", "python"], "resume_text": "Candidate with skills: React, NodeJS, python"}
+{"candidate_id": "C022", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Machine Learning", "Python"], "resume_text": "Candidate with skills: Machine Learning, Python"}
+{"candidate_id": "C023", "city": "Islamabad", "years_exp": 8, "raw_skills": ["HTML", "python"], "resume_text": "Candidate with skills: HTML, python"}
+{"candidate_id": "C024", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["JavaScript", "Java", "NodeJS", "CSS", "Node.js"], "resume_text": "Candidate with skills: JavaScript, Java, NodeJS, CSS, Node.js"}
+{"candidate_id": "C025", "city": "Islamabad", "years_exp": 3, "raw_skills": ["NodeJS", "Machine Learning", "Python", "python", "Java"], "resume_text": "Candidate with skills: NodeJS, Machine Learning, Python, python, Java"}
+{"candidate_id": "C026", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C027", "city": "Karachi", "years_exp": 8, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C028", "city": "Hyderabad", "years_exp": 2, "raw_skills": ["Java", "Machine Learning"], "resume_text": "Candidate with skills: Java, Machine Learning"}
+{"candidate_id": "C029", "city": "Lahore", "years_exp": 8, "raw_skills": ["HTML", "CSS", "SQL"], "resume_text": "Candidate with skills: HTML, CSS, SQL"}
+{"candidate_id": "C030", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Node.js", "SQL"], "resume_text": "Candidate with skills: Node.js, SQL"}
+{"candidate_id": "C031", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Machine Learning", "python", "JavaScript", "HTML", "Python"], "resume_text": "Candidate with skills: Machine Learning, python, JavaScript, HTML, Python"}
+{"candidate_id": "C032", "city": "Karachi", "years_exp": 3, "raw_skills": ["HTML", "JavaScript", "CSS", "Python", "Machine Learning"], "resume_text": "Candidate with skills: HTML, JavaScript, CSS, Python, Machine Learning"}
+{"candidate_id": "C033", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C034", "city": "Lahore", "years_exp": 7, "raw_skills": ["JavaScript", "Node.js", "Machine Learning", "React", "CSS"], "resume_text": "Candidate with skills: JavaScript, Node.js, Machine Learning, React, CSS"}
+{"candidate_id": "C035", "city": "Lahore", "years_exp": 1, "raw_skills": ["Machine Learning", "SQL"], "resume_text": "Candidate with skills: Machine Learning, SQL"}
+{"candidate_id": "C036", "city": "Sukkur", "years_exp": 5, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C037", "city": "Karachi", "years_exp": 6, "raw_skills": ["SQL", "Machine Learning", "Python", "python"], "resume_text": "Candidate with skills: SQL, Machine Learning, Python, python"}
+{"candidate_id": "C038", "city": "Lahore", "years_exp": 8, "raw_skills": ["python", "JavaScript", "CSS"], "resume_text": "Candidate with skills: python, JavaScript, CSS"}
+{"candidate_id": "C039", "city": "Sukkur", "years_exp": 3, "raw_skills": ["Java", "SQL", "React", "Node.js"], "resume_text": "Candidate with skills: Java, SQL, React, Node.js"}
+{"candidate_id": "C040", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C041", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C042", "city": "Lahore", "years_exp": 6, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C043", "city": "Lahore", "years_exp": 6, "raw_skills": ["Machine Learning", "JavaScript", "SQL", "Python"], "resume_text": "Candidate with skills: Machine Learning, JavaScript, SQL, Python"}
+{"candidate_id": "C044", "city": "Islamabad", "years_exp": 7, "raw_skills": ["SQL"], "resume_text": "Candidate with skills: SQL"}
+{"candidate_id": "C045", "city": "Lahore", "years_exp": 3, "raw_skills": ["SQL", "HTML", "Machine Learning"], "resume_text": "Candidate with skills: SQL, HTML, Machine Learning"}
+{"candidate_id": "C046", "city": "Karachi", "years_exp": 5, "raw_skills": ["JavaScript", "Python", "HTML"], "resume_text": "Candidate with skills: JavaScript, Python, HTML"}
+{"candidate_id": "C047", "city": "Hyderabad", "years_exp": 7, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C048", "city": "Lahore", "years_exp": 1, "raw_skills": ["HTML", "Java", "Python", "python", "SQL"], "resume_text": "Candidate with skills: HTML, Java, Python, python, SQL"}
+{"candidate_id": "C049", "city": "Lahore", "years_exp": 0, "raw_skills": ["python", "JavaScript", "SQL", "React", "Node.js"], "resume_text": "Candidate with skills: python, JavaScript, SQL, React, Node.js"}
+{"candidate_id": "C050", "city": "Lahore", "years_exp": 5, "raw_skills": ["python", "SQL", "HTML", "NodeJS", "Java"], "resume_text": "Candidate with skills: python, SQL, HTML, NodeJS, Java"}
+{"candidate_id": "C051", "city": "Lahore", "years_exp": 4, "raw_skills": ["Node.js", "SQL"], "resume_text": "Candidate with skills: Node.js, SQL"}
+{"candidate_id": "C052", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["NodeJS", "python", "Python", "Machine Learning"], "resume_text": "Candidate with skills: NodeJS, python, Python, Machine Learning"}
+{"candidate_id": "C053", "city": "Lahore", "years_exp": 8, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C054", "city": "Lahore", "years_exp": 5, "raw_skills": ["Java", "NodeJS", "python"], "resume_text": "Candidate with skills: Java, NodeJS, python"}
+{"candidate_id": "C055", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Java", "Machine Learning", "HTML"], "resume_text": "Candidate with skills: Java, Machine Learning, HTML"}
+{"candidate_id": "C056", "city": "Hyderabad", "years_exp": 4, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C057", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Java"], "resume_text": "Candidate with skills: Java"}
+{"candidate_id": "C058", "city": "Lahore", "years_exp": 4, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C059", "city": "Lahore", "years_exp": 4, "raw_skills": ["CSS", "JavaScript", "NodeJS"], "resume_text": "Candidate with skills: CSS, JavaScript, NodeJS"}
+{"candidate_id": "C060", "city": "Sukkur", "years_exp": 4, "raw_skills": ["Machine Learning", "Node.js", "Python", "python", "NodeJS"], "resume_text": "Candidate with skills: Machine Learning, Node.js, Python, python, NodeJS"}
+{"candidate_id": "C061", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C062", "city": "Sukkur", "years_exp": 8, "raw_skills": ["Java", "Machine Learning", "HTML"], "resume_text": "Candidate with skills: Java, Machine Learning, HTML"}
+{"candidate_id": "C063", "city": "Karachi", "years_exp": 2, "raw_skills": ["python"], "resume_text": "Candidate with skills: python"}
+{"candidate_id": "C064", "city": "Lahore", "years_exp": 0, "raw_skills": ["Python", "NodeJS", "HTML", "Java", "JavaScript"], "resume_text": "Candidate with skills: Python, NodeJS, HTML, Java, JavaScript"}
+{"candidate_id": "C065", "city": "Lahore", "years_exp": 3, "raw_skills": ["NodeJS", "Python", "React"], "resume_text": "Candidate with skills: NodeJS, Python, React"}
+{"candidate_id": "C066", "city": "Hyderabad", "years_exp": 6, "raw_skills": ["NodeJS"], "resume_text": "Candidate with skills: NodeJS"}
+{"candidate_id": "C067", "city": "Karachi", "years_exp": 2, "raw_skills": ["Java", "JavaScript", "React", "HTML", "CSS"], "resume_text": "Candidate with skills: Java, JavaScript, React, HTML, CSS"}
+{"candidate_id": "C068", "city": "Lahore", "years_exp": 1, "raw_skills": ["SQL", "JavaScript", "Node.js"], "resume_text": "Candidate with skills: SQL, JavaScript, Node.js"}
+{"candidate_id": "C069", "city": "Sukkur", "years_exp": 5, "raw_skills": ["Python", "Machine Learning", "JavaScript", "HTML"], "resume_text": "Candidate with skills: Python, Machine Learning, JavaScript, HTML"}
+{"candidate_id": "C070", "city": "Lahore", "years_exp": 6, "raw_skills": ["JavaScript", "React", "Python"], "resume_text": "Candidate with skills: JavaScript, React, Python"}
+{"candidate_id": "C071", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Node.js", "python", "React"], "resume_text": "Candidate with skills: Node.js, python, React"}
+{"candidate_id": "C072", "city": "Karachi", "years_exp": 4, "raw_skills": ["React", "HTML", "NodeJS", "Python"], "resume_text": "Candidate with skills: React, HTML, NodeJS, Python"}
+{"candidate_id": "C073", "city": "Karachi", "years_exp": 1, "raw_skills": ["CSS", "Node.js"], "resume_text": "Candidate with skills: CSS, Node.js"}
+{"candidate_id": "C074", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["SQL", "NodeJS", "CSS", "React", "Node.js"], "resume_text": "Candidate with skills: SQL, NodeJS, CSS, React, Node.js"}
+{"candidate_id": "C075", "city": "Sukkur", "years_exp": 0, "raw_skills": ["CSS", "JavaScript", "Node.js", "Python"], "resume_text": "Candidate with skills: CSS, JavaScript, Node.js, Python"}
+{"candidate_id": "C076", "city": "Islamabad", "years_exp": 5, "raw_skills": ["HTML", "JavaScript", "NodeJS", "SQL", "Python"], "resume_text": "Candidate with skills: HTML, JavaScript, NodeJS, SQL, Python"}
+{"candidate_id": "C077", "city": "Hyderabad", "years_exp": 4, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C078", "city": "Lahore", "years_exp": 6, "raw_skills": ["NodeJS", "SQL", "Node.js", "Java"], "resume_text": "Candidate with skills: NodeJS, SQL, Node.js, Java"}
+{"candidate_id": "C079", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["React", "Java", "Node.js", "SQL"], "resume_text": "Candidate with skills: React, Java, Node.js, SQL"}
+{"candidate_id": "C080", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["Node.js", "JavaScript", "SQL"], "resume_text": "Candidate with skills: Node.js, JavaScript, SQL"}
+{"candidate_id": "C081", "city": "Lahore", "years_exp": 1, "raw_skills": ["Machine Learning", "React", "JavaScript", "CSS"], "resume_text": "Candidate with skills: Machine Learning, React, JavaScript, CSS"}
+{"candidate_id": "C082", "city": "Karachi", "years_exp": 3, "raw_skills": ["HTML", "CSS", "NodeJS"], "resume_text": "Candidate with skills: HTML, CSS, NodeJS"}
+{"candidate_id": "C083", "city": "Karachi", "years_exp": 0, "raw_skills": ["JavaScript", "React", "Java"], "resume_text": "Candidate with skills: JavaScript, React, Java"}
+{"candidate_id": "C084", "city": "Karachi", "years_exp": 7, "raw_skills": ["Machine Learning", "CSS"], "resume_text": "Candidate with skills: Machine Learning, CSS"}
+{"candidate_id": "C085", "city": "Sukkur", "years_exp": 6, "raw_skills": ["React", "CSS", "JavaScript", "SQL"], "resume_text": "Candidate with skills: React, CSS, JavaScript, SQL"}
+{"candidate_id": "C086", "city": "Karachi", "years_exp": 6, "raw_skills": ["Java", "Python"], "resume_text": "Candidate with skills: Java, Python"}
+{"candidate_id": "C087", "city": "Sukkur", "years_exp": 0, "raw_skills": ["Java", "HTML"], "resume_text": "Candidate with skills: Java, HTML"}
+{"candidate_id": "C088", "city": "Sukkur", "years_exp": 8, "raw_skills": ["JavaScript", "python", "Machine Learning", "Java", "SQL"], "resume_text": "Candidate with skills: JavaScript, python, Machine Learning, Java, SQL"}
+{"candidate_id": "C089", "city": "Hyderabad", "years_exp": 7, "raw_skills": ["CSS", "NodeJS", "Machine Learning", "SQL", "HTML"], "resume_text": "Candidate with skills: CSS, NodeJS, Machine Learning, SQL, HTML"}
+{"candidate_id": "C090", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Machine Learning", "React"], "resume_text": "Candidate with skills: Machine Learning, React"}
+{"candidate_id": "C091", "city": "Islamabad", "years_exp": 7, "raw_skills": ["HTML", "Machine Learning", "JavaScript"], "resume_text": "Candidate with skills: HTML, Machine Learning, JavaScript"}
+{"candidate_id": "C092", "city": "Lahore", "years_exp": 4, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C093", "city": "Lahore", "years_exp": 2, "raw_skills": ["NodeJS", "HTML", "python"], "resume_text": "Candidate with skills: NodeJS, HTML, python"}
+{"candidate_id": "C094", "city": "Lahore", "years_exp": 1, "raw_skills": ["SQL", "Java"], "resume_text": "Candidate with skills: SQL, Java"}
+{"candidate_id": "C095", "city": "Sukkur", "years_exp": 0, "raw_skills": ["SQL", "NodeJS", "HTML", "Machine Learning"], "resume_text": "Candidate with skills: SQL, NodeJS, HTML, Machine Learning"}
+{"candidate_id": "C096", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["SQL", "React"], "resume_text": "Candidate with skills: SQL, React"}
+{"candidate_id": "C097", "city": "Sukkur", "years_exp": 6, "raw_skills": ["SQL", "Machine Learning", "Python", "NodeJS", "Java"], "resume_text": "Candidate with skills: SQL, Machine Learning, Python, NodeJS, Java"}
+{"candidate_id": "C098", "city": "Islamabad", "years_exp": 6, "raw_skills": ["HTML", "CSS", "JavaScript", "Machine Learning", "python"], "resume_text": "Candidate with skills: HTML, CSS, JavaScript, Machine Learning, python"}
+{"candidate_id": "C099", "city": "Lahore", "years_exp": 7, "raw_skills": ["Python", "SQL", "NodeJS", "CSS"], "resume_text": "Candidate with skills: Python, SQL, NodeJS, CSS"}
+{"candidate_id": "C100", "city": "Karachi", "years_exp": 6, "raw_skills": ["CSS", "HTML"], "resume_text": "Candidate with skills: CSS, HTML"}
+{"candidate_id": "C101", "city": "Sukkur", "years_exp": 2, "raw_skills": ["CSS", "Python", "python", "SQL", "HTML"], "resume_text": "Candidate with skills: CSS, Python, python, SQL, HTML"}
+{"candidate_id": "C102", "city": "Sukkur", "years_exp": 5, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C103", "city": "Islamabad", "years_exp": 6, "raw_skills": ["Machine Learning", "NodeJS"], "resume_text": "Candidate with skills: Machine Learning, NodeJS"}
+{"candidate_id": "C104", "city": "Sukkur", "years_exp": 0, "raw_skills": ["SQL", "Node.js", "python"], "resume_text": "Candidate with skills: SQL, Node.js, python"}
+{"candidate_id": "C105", "city": "Karachi", "years_exp": 0, "raw_skills": ["Python", "NodeJS", "JavaScript", "python", "SQL"], "resume_text": "Candidate with skills: Python, NodeJS, JavaScript, python, SQL"}
+{"candidate_id": "C106", "city": "Hyderabad", "years_exp": 2, "raw_skills": ["JavaScript", "Python"], "resume_text": "Candidate with skills: JavaScript, Python"}
+{"candidate_id": "C107", "city": "Karachi", "years_exp": 3, "raw_skills": ["Java", "Machine Learning"], "resume_text": "Candidate with skills: Java, Machine Learning"}
+{"candidate_id": "C108", "city": "Lahore", "years_exp": 4, "raw_skills": ["Node.js", "NodeJS", "Java", "python"], "resume_text": "Candidate with skills: Node.js, NodeJS, Java, python"}
+{"candidate_id": "C109", "city": "Karachi", "years_exp": 4, "raw_skills": ["CSS"], "resume_text": "Candidate with skills: CSS"}
+{"candidate_id": "C110", "city": "Hyderabad", "years_exp": 3, "raw_skills": ["React", "SQL", "CSS", "JavaScript", "Python"], "resume_text": "Candidate with skills: React, SQL, CSS, JavaScript, Python"}
+{"candidate_id": "C111", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C112", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Python", "NodeJS", "HTML", "SQL", "CSS"], "resume_text": "Candidate with skills: Python, NodeJS, HTML, SQL, CSS"}
+{"candidate_id": "C113", "city": "Sukkur", "years_exp": 1, "raw_skills": ["React", "NodeJS", "Python", "SQL", "Machine Learning"], "resume_text": "Candidate with skills: React, NodeJS, Python, SQL, Machine Learning"}
+{"candidate_id": "C114", "city": "Lahore", "years_exp": 8, "raw_skills": ["NodeJS", "Machine Learning", "Java", "SQL"], "resume_text": "Candidate with skills: NodeJS, Machine Learning, Java, SQL"}
+{"candidate_id": "C115", "city": "Sukkur", "years_exp": 6, "raw_skills": ["CSS", "HTML", "Machine Learning"], "resume_text": "Candidate with skills: CSS, HTML, Machine Learning"}
+{"candidate_id": "C116", "city": "Sukkur", "years_exp": 3, "raw_skills": ["Node.js", "NodeJS", "JavaScript", "python", "Java"], "resume_text": "Candidate with skills: Node.js, NodeJS, JavaScript, python, Java"}
+{"candidate_id": "C117", "city": "Karachi", "years_exp": 7, "raw_skills": ["CSS", "React", "SQL", "NodeJS"], "resume_text": "Candidate with skills: CSS, React, SQL, NodeJS"}
+{"candidate_id": "C118", "city": "Islamabad", "years_exp": 4, "raw_skills": ["Java", "Machine Learning", "JavaScript"], "resume_text": "Candidate with skills: Java, Machine Learning, JavaScript"}
+{"candidate_id": "C119", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["Node.js", "CSS", "React"], "resume_text": "Candidate with skills: Node.js, CSS, React"}
+{"candidate_id": "C120", "city": "Hyderabad", "years_exp": 3, "raw_skills": ["JavaScript", "python", "React", "SQL", "HTML"], "resume_text": "Candidate with skills: JavaScript, python, React, SQL, HTML"}
+{"candidate_id": "C121", "city": "Karachi", "years_exp": 4, "raw_skills": ["React", "Machine Learning", "CSS", "Python"], "resume_text": "Candidate with skills: React, Machine Learning, CSS, Python"}
+{"candidate_id": "C122", "city": "Islamabad", "years_exp": 5, "raw_skills": ["SQL", "JavaScript"], "resume_text": "Candidate with skills: SQL, JavaScript"}
+{"candidate_id": "C123", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["HTML", "React", "NodeJS", "SQL"], "resume_text": "Candidate with skills: HTML, React, NodeJS, SQL"}
+{"candidate_id": "C124", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Machine Learning", "Node.js", "CSS"], "resume_text": "Candidate with skills: Machine Learning, Node.js, CSS"}
+{"candidate_id": "C125", "city": "Islamabad", "years_exp": 1, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C126", "city": "Hyderabad", "years_exp": 8, "raw_skills": ["Java", "JavaScript", "CSS", "Machine Learning", "React"], "resume_text": "Candidate with skills: Java, JavaScript, CSS, Machine Learning, React"}
+{"candidate_id": "C127", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Node.js", "python", "JavaScript", "React", "CSS"], "resume_text": "Candidate with skills: Node.js, python, JavaScript, React, CSS"}
+{"candidate_id": "C128", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Python", "HTML", "Java"], "resume_text": "Candidate with skills: Python, HTML, Java"}
+{"candidate_id": "C129", "city": "Islamabad", "years_exp": 2, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C130", "city": "Sukkur", "years_exp": 7, "raw_skills": ["python", "Python", "Node.js", "Machine Learning"], "resume_text": "Candidate with skills: python, Python, Node.js, Machine Learning"}
+{"candidate_id": "C131", "city": "Sukkur", "years_exp": 1, "raw_skills": ["Java", "Python", "Node.js"], "resume_text": "Candidate with skills: Java, Python, Node.js"}
+{"candidate_id": "C132", "city": "Sukkur", "years_exp": 1, "raw_skills": ["SQL"], "resume_text": "Candidate with skills: SQL"}
+{"candidate_id": "C133", "city": "Hyderabad", "years_exp": 4, "raw_skills": ["React", "Python", "Java", "HTML", "SQL"], "resume_text": "Candidate with skills: React, Python, Java, HTML, SQL"}
+{"candidate_id": "C134", "city": "Karachi", "years_exp": 8, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C135", "city": "Sukkur", "years_exp": 7, "raw_skills": ["CSS", "React", "JavaScript", "SQL"], "resume_text": "Candidate with skills: CSS, React, JavaScript, SQL"}
+{"candidate_id": "C136", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["CSS", "SQL", "Node.js"], "resume_text": "Candidate with skills: CSS, SQL, Node.js"}
+{"candidate_id": "C137", "city": "Karachi", "years_exp": 2, "raw_skills": ["python", "JavaScript", "CSS", "Node.js", "NodeJS"], "resume_text": "Candidate with skills: python, JavaScript, CSS, Node.js, NodeJS"}
+{"candidate_id": "C138", "city": "Karachi", "years_exp": 2, "raw_skills": ["Java", "HTML"], "resume_text": "Candidate with skills: Java, HTML"}
+{"candidate_id": "C139", "city": "Sukkur", "years_exp": 7, "raw_skills": ["SQL"], "resume_text": "Candidate with skills: SQL"}
+{"candidate_id": "C140", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Python", "JavaScript", "Node.js"], "resume_text": "Candidate with skills: Python, JavaScript, Node.js"}
+{"candidate_id": "C141", "city": "Lahore", "years_exp": 4, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C142", "city": "Lahore", "years_exp": 2, "raw_skills": ["React", "JavaScript", "SQL", "python", "Node.js"], "resume_text": "Candidate with skills: React, JavaScript, SQL, python, Node.js"}
+{"candidate_id": "C143", "city": "Lahore", "years_exp": 4, "raw_skills": ["Java", "python", "Python"], "resume_text": "Candidate with skills: Java, python, Python"}
+{"candidate_id": "C144", "city": "Islamabad", "years_exp": 6, "raw_skills": ["CSS", "Node.js", "Machine Learning", "python", "JavaScript"], "resume_text": "Candidate with skills: CSS, Node.js, Machine Learning, python, JavaScript"}
+{"candidate_id": "C145", "city": "Sukkur", "years_exp": 1, "raw_skills": ["HTML", "React", "Machine Learning"], "resume_text": "Candidate with skills: HTML, React, Machine Learning"}
+{"candidate_id": "C146", "city": "Karachi", "years_exp": 3, "raw_skills": ["Python", "SQL", "NodeJS", "Node.js", "React"], "resume_text": "Candidate with skills: Python, SQL, NodeJS, Node.js, React"}
+{"candidate_id": "C147", "city": "Lahore", "years_exp": 7, "raw_skills": ["CSS", "Python", "Node.js", "React", "SQL"], "resume_text": "Candidate with skills: CSS, Python, Node.js, React, SQL"}
+{"candidate_id": "C148", "city": "Sukkur", "years_exp": 7, "raw_skills": ["React", "Machine Learning", "Node.js", "Java", "HTML"], "resume_text": "Candidate with skills: React, Machine Learning, Node.js, Java, HTML"}
+{"candidate_id": "C149", "city": "Islamabad", "years_exp": 6, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C150", "city": "Islamabad", "years_exp": 6, "raw_skills": ["NodeJS", "python", "Java"], "resume_text": "Candidate with skills: NodeJS, python, Java"}
+{"candidate_id": "C151", "city": "Sukkur", "years_exp": 1, "raw_skills": ["Node.js", "SQL", "HTML", "Python"], "resume_text": "Candidate with skills: Node.js, SQL, HTML, Python"}
+{"candidate_id": "C152", "city": "Sukkur", "years_exp": 8, "raw_skills": ["Node.js", "NodeJS", "python"], "resume_text": "Candidate with skills: Node.js, NodeJS, python"}
+{"candidate_id": "C153", "city": "Hyderabad", "years_exp": 7, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C154", "city": "Hyderabad", "years_exp": 7, "raw_skills": ["Python", "JavaScript", "HTML", "NodeJS"], "resume_text": "Candidate with skills: Python, JavaScript, HTML, NodeJS"}
+{"candidate_id": "C155", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Python", "JavaScript", "Node.js", "Java"], "resume_text": "Candidate with skills: Python, JavaScript, Node.js, Java"}
+{"candidate_id": "C156", "city": "Islamabad", "years_exp": 8, "raw_skills": ["python", "Python", "JavaScript", "Java"], "resume_text": "Candidate with skills: python, Python, JavaScript, Java"}
+{"candidate_id": "C157", "city": "Sukkur", "years_exp": 1, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C158", "city": "Karachi", "years_exp": 2, "raw_skills": ["python", "Machine Learning"], "resume_text": "Candidate with skills: python, Machine Learning"}
+{"candidate_id": "C159", "city": "Sukkur", "years_exp": 7, "raw_skills": ["Node.js", "HTML", "React", "SQL"], "resume_text": "Candidate with skills: Node.js, HTML, React, SQL"}
+{"candidate_id": "C160", "city": "Lahore", "years_exp": 6, "raw_skills": ["Machine Learning", "HTML"], "resume_text": "Candidate with skills: Machine Learning, HTML"}
+{"candidate_id": "C161", "city": "Lahore", "years_exp": 1, "raw_skills": ["CSS", "HTML"], "resume_text": "Candidate with skills: CSS, HTML"}
+{"candidate_id": "C162", "city": "Islamabad", "years_exp": 0, "raw_skills": ["SQL", "NodeJS", "HTML"], "resume_text": "Candidate with skills: SQL, NodeJS, HTML"}
+{"candidate_id": "C163", "city": "Lahore", "years_exp": 7, "raw_skills": ["Node.js", "CSS", "Machine Learning"], "resume_text": "Candidate with skills: Node.js, CSS, Machine Learning"}
+{"candidate_id": "C164", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Machine Learning", "NodeJS", "CSS", "SQL", "JavaScript"], "resume_text": "Candidate with skills: Machine Learning, NodeJS, CSS, SQL, JavaScript"}
+{"candidate_id": "C165", "city": "Lahore", "years_exp": 6, "raw_skills": ["CSS", "SQL"], "resume_text": "Candidate with skills: CSS, SQL"}
+{"candidate_id": "C166", "city": "Sukkur", "years_exp": 6, "raw_skills": ["NodeJS"], "resume_text": "Candidate with skills: NodeJS"}
+{"candidate_id": "C167", "city": "Lahore", "years_exp": 8, "raw_skills": ["React", "Java", "Machine Learning", "Python"], "resume_text": "Candidate with skills: React, Java, Machine Learning, Python"}
+{"candidate_id": "C168", "city": "Sukkur", "years_exp": 0, "raw_skills": ["NodeJS", "python", "Machine Learning", "CSS", "Node.js"], "resume_text": "Candidate with skills: NodeJS, python, Machine Learning, CSS, Node.js"}
+{"candidate_id": "C169", "city": "Karachi", "years_exp": 7, "raw_skills": ["SQL", "Java"], "resume_text": "Candidate with skills: SQL, Java"}
+{"candidate_id": "C170", "city": "Karachi", "years_exp": 5, "raw_skills": ["NodeJS", "CSS", "SQL"], "resume_text": "Candidate with skills: NodeJS, CSS, SQL"}
+{"candidate_id": "C171", "city": "Karachi", "years_exp": 3, "raw_skills": ["SQL", "NodeJS", "Machine Learning", "Python", "Node.js"], "resume_text": "Candidate with skills: SQL, NodeJS, Machine Learning, Python, Node.js"}
+{"candidate_id": "C172", "city": "Karachi", "years_exp": 1, "raw_skills": ["JavaScript", "python", "SQL"], "resume_text": "Candidate with skills: JavaScript, python, SQL"}
+{"candidate_id": "C173", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Java", "Node.js", "Python", "HTML"], "resume_text": "Candidate with skills: Java, Node.js, Python, HTML"}
+{"candidate_id": "C174", "city": "Lahore", "years_exp": 3, "raw_skills": ["NodeJS", "React", "SQL"], "resume_text": "Candidate with skills: NodeJS, React, SQL"}
+{"candidate_id": "C175", "city": "Karachi", "years_exp": 6, "raw_skills": ["SQL", "CSS", "Java", "HTML", "python"], "resume_text": "Candidate with skills: SQL, CSS, Java, HTML, python"}
+{"candidate_id": "C176", "city": "Sukkur", "years_exp": 4, "raw_skills": ["React", "JavaScript", "Machine Learning", "Java", "python"], "resume_text": "Candidate with skills: React, JavaScript, Machine Learning, Java, python"}
+{"candidate_id": "C177", "city": "Hyderabad", "years_exp": 2, "raw_skills": ["Node.js", "Python", "Machine Learning", "React"], "resume_text": "Candidate with skills: Node.js, Python, Machine Learning, React"}
+{"candidate_id": "C178", "city": "Islamabad", "years_exp": 4, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C179", "city": "Sukkur", "years_exp": 7, "raw_skills": ["Node.js", "Machine Learning", "React", "JavaScript"], "resume_text": "Candidate with skills: Node.js, Machine Learning, React, JavaScript"}
+{"candidate_id": "C180", "city": "Sukkur", "years_exp": 5, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C181", "city": "Karachi", "years_exp": 0, "raw_skills": ["Node.js", "React", "Python", "SQL", "Java"], "resume_text": "Candidate with skills: Node.js, React, Python, SQL, Java"}
+{"candidate_id": "C182", "city": "Lahore", "years_exp": 4, "raw_skills": ["Machine Learning", "Node.js", "JavaScript", "NodeJS", "python"], "resume_text": "Candidate with skills: Machine Learning, Node.js, JavaScript, NodeJS, python"}
+{"candidate_id": "C183", "city": "Karachi", "years_exp": 4, "raw_skills": ["React", "python"], "resume_text": "Candidate with skills: React, python"}
+{"candidate_id": "C184", "city": "Karachi", "years_exp": 4, "raw_skills": ["Python", "CSS", "NodeJS", "Java"], "resume_text": "Candidate with skills: Python, CSS, NodeJS, Java"}
+{"candidate_id": "C185", "city": "Lahore", "years_exp": 8, "raw_skills": ["SQL", "Java", "JavaScript"], "resume_text": "Candidate with skills: SQL, Java, JavaScript"}
+{"candidate_id": "C186", "city": "Lahore", "years_exp": 4, "raw_skills": ["HTML", "React", "Node.js"], "resume_text": "Candidate with skills: HTML, React, Node.js"}
+{"candidate_id": "C187", "city": "Karachi", "years_exp": 2, "raw_skills": ["Node.js", "NodeJS", "python", "Machine Learning"], "resume_text": "Candidate with skills: Node.js, NodeJS, python, Machine Learning"}
+{"candidate_id": "C188", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["React", "SQL"], "resume_text": "Candidate with skills: React, SQL"}
+{"candidate_id": "C189", "city": "Karachi", "years_exp": 4, "raw_skills": ["SQL"], "resume_text": "Candidate with skills: SQL"}
+{"candidate_id": "C190", "city": "Sukkur", "years_exp": 5, "raw_skills": ["python", "Machine Learning", "NodeJS", "Node.js", "CSS"], "resume_text": "Candidate with skills: python, Machine Learning, NodeJS, Node.js, CSS"}
+{"candidate_id": "C191", "city": "Lahore", "years_exp": 7, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C192", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["CSS"], "resume_text": "Candidate with skills: CSS"}
+{"candidate_id": "C193", "city": "Sukkur", "years_exp": 1, "raw_skills": ["JavaScript", "python", "Machine Learning", "Node.js", "NodeJS"], "resume_text": "Candidate with skills: JavaScript, python, Machine Learning, Node.js, NodeJS"}
+{"candidate_id": "C194", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Python", "React"], "resume_text": "Candidate with skills: Python, React"}
+{"candidate_id": "C195", "city": "Lahore", "years_exp": 8, "raw_skills": ["python"], "resume_text": "Candidate with skills: python"}
+{"candidate_id": "C196", "city": "Islamabad", "years_exp": 8, "raw_skills": ["SQL", "Machine Learning"], "resume_text": "Candidate with skills: SQL, Machine Learning"}
+{"candidate_id": "C197", "city": "Sukkur", "years_exp": 6, "raw_skills": ["CSS", "Java", "SQL", "python"], "resume_text": "Candidate with skills: CSS, Java, SQL, python"}
+{"candidate_id": "C198", "city": "Sukkur", "years_exp": 7, "raw_skills": ["Python", "NodeJS", "JavaScript"], "resume_text": "Candidate with skills: Python, NodeJS, JavaScript"}
+{"candidate_id": "C199", "city": "Islamabad", "years_exp": 8, "raw_skills": ["NodeJS", "python"], "resume_text": "Candidate with skills: NodeJS, python"}
+{"candidate_id": "C200", "city": "Lahore", "years_exp": 1, "raw_skills": ["Python", "SQL", "Node.js"], "resume_text": "Candidate with skills: Python, SQL, Node.js"}
+{"candidate_id": "C201", "city": "Islamabad", "years_exp": 3, "raw_skills": ["python", "JavaScript", "Python", "HTML"], "resume_text": "Candidate with skills: python, JavaScript, Python, HTML"}
+{"candidate_id": "C202", "city": "Karachi", "years_exp": 8, "raw_skills": ["CSS", "JavaScript"], "resume_text": "Candidate with skills: CSS, JavaScript"}
+{"candidate_id": "C203", "city": "Lahore", "years_exp": 5, "raw_skills": ["CSS", "JavaScript"], "resume_text": "Candidate with skills: CSS, JavaScript"}
+{"candidate_id": "C204", "city": "Islamabad", "years_exp": 2, "raw_skills": ["CSS", "Python"], "resume_text": "Candidate with skills: CSS, Python"}
+{"candidate_id": "C205", "city": "Lahore", "years_exp": 1, "raw_skills": ["HTML", "Node.js"], "resume_text": "Candidate with skills: HTML, Node.js"}
+{"candidate_id": "C206", "city": "Karachi", "years_exp": 5, "raw_skills": ["Java"], "resume_text": "Candidate with skills: Java"}
+{"candidate_id": "C207", "city": "Karachi", "years_exp": 2, "raw_skills": ["CSS", "NodeJS"], "resume_text": "Candidate with skills: CSS, NodeJS"}
+{"candidate_id": "C208", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["Python", "Java", "SQL"], "resume_text": "Candidate with skills: Python, Java, SQL"}
+{"candidate_id": "C209", "city": "Sukkur", "years_exp": 5, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C210", "city": "Karachi", "years_exp": 8, "raw_skills": ["CSS", "python", "Machine Learning", "JavaScript", "Node.js"], "resume_text": "Candidate with skills: CSS, python, Machine Learning, JavaScript, Node.js"}
+{"candidate_id": "C211", "city": "Sukkur", "years_exp": 6, "raw_skills": ["Machine Learning", "Python", "CSS"], "resume_text": "Candidate with skills: Machine Learning, Python, CSS"}
+{"candidate_id": "C212", "city": "Karachi", "years_exp": 1, "raw_skills": ["React", "python", "Machine Learning", "HTML"], "resume_text": "Candidate with skills: React, python, Machine Learning, HTML"}
+{"candidate_id": "C213", "city": "Lahore", "years_exp": 4, "raw_skills": ["CSS", "Java", "python"], "resume_text": "Candidate with skills: CSS, Java, python"}
+{"candidate_id": "C214", "city": "Hyderabad", "years_exp": 8, "raw_skills": ["React", "CSS", "HTML", "NodeJS", "JavaScript"], "resume_text": "Candidate with skills: React, CSS, HTML, NodeJS, JavaScript"}
+{"candidate_id": "C215", "city": "Karachi", "years_exp": 1, "raw_skills": ["Machine Learning", "HTML", "SQL"], "resume_text": "Candidate with skills: Machine Learning, HTML, SQL"}
+{"candidate_id": "C216", "city": "Islamabad", "years_exp": 7, "raw_skills": ["JavaScript", "SQL", "Machine Learning", "React", "HTML"], "resume_text": "Candidate with skills: JavaScript, SQL, Machine Learning, React, HTML"}
+{"candidate_id": "C217", "city": "Islamabad", "years_exp": 4, "raw_skills": ["SQL", "python", "NodeJS", "React"], "resume_text": "Candidate with skills: SQL, python, NodeJS, React"}
+{"candidate_id": "C218", "city": "Karachi", "years_exp": 1, "raw_skills": ["Java", "Machine Learning", "python"], "resume_text": "Candidate with skills: Java, Machine Learning, python"}
+{"candidate_id": "C219", "city": "Karachi", "years_exp": 5, "raw_skills": ["SQL"], "resume_text": "Candidate with skills: SQL"}
+{"candidate_id": "C220", "city": "Hyderabad", "years_exp": 8, "raw_skills": ["HTML", "Python"], "resume_text": "Candidate with skills: HTML, Python"}
+{"candidate_id": "C221", "city": "Sukkur", "years_exp": 0, "raw_skills": ["NodeJS", "python", "SQL", "React", "HTML"], "resume_text": "Candidate with skills: NodeJS, python, SQL, React, HTML"}
+{"candidate_id": "C222", "city": "Karachi", "years_exp": 8, "raw_skills": ["CSS", "Node.js", "NodeJS"], "resume_text": "Candidate with skills: CSS, Node.js, NodeJS"}
+{"candidate_id": "C223", "city": "Lahore", "years_exp": 1, "raw_skills": ["Java", "Machine Learning"], "resume_text": "Candidate with skills: Java, Machine Learning"}
+{"candidate_id": "C224", "city": "Islamabad", "years_exp": 3, "raw_skills": ["HTML", "NodeJS", "python"], "resume_text": "Candidate with skills: HTML, NodeJS, python"}
+{"candidate_id": "C225", "city": "Hyderabad", "years_exp": 4, "raw_skills": ["HTML", "CSS", "React", "Python"], "resume_text": "Candidate with skills: HTML, CSS, React, Python"}
+{"candidate_id": "C226", "city": "Islamabad", "years_exp": 4, "raw_skills": ["Java"], "resume_text": "Candidate with skills: Java"}
+{"candidate_id": "C227", "city": "Lahore", "years_exp": 6, "raw_skills": ["NodeJS", "Python", "Java"], "resume_text": "Candidate with skills: NodeJS, Python, Java"}
+{"candidate_id": "C228", "city": "Karachi", "years_exp": 1, "raw_skills": ["Java"], "resume_text": "Candidate with skills: Java"}
+{"candidate_id": "C229", "city": "Lahore", "years_exp": 5, "raw_skills": ["JavaScript", "SQL", "CSS", "Machine Learning", "Java"], "resume_text": "Candidate with skills: JavaScript, SQL, CSS, Machine Learning, Java"}
+{"candidate_id": "C230", "city": "Karachi", "years_exp": 2, "raw_skills": ["NodeJS", "CSS", "python"], "resume_text": "Candidate with skills: NodeJS, CSS, python"}
+{"candidate_id": "C231", "city": "Karachi", "years_exp": 4, "raw_skills": ["CSS", "Python"], "resume_text": "Candidate with skills: CSS, Python"}
+{"candidate_id": "C232", "city": "Sukkur", "years_exp": 4, "raw_skills": ["React", "SQL", "Machine Learning", "HTML"], "resume_text": "Candidate with skills: React, SQL, Machine Learning, HTML"}
+{"candidate_id": "C233", "city": "Islamabad", "years_exp": 6, "raw_skills": ["HTML", "python"], "resume_text": "Candidate with skills: HTML, python"}
+{"candidate_id": "C234", "city": "Hyderabad", "years_exp": 7, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C235", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["React", "Node.js", "Python", "JavaScript", "Machine Learning"], "resume_text": "Candidate with skills: React, Node.js, Python, JavaScript, Machine Learning"}
+{"candidate_id": "C236", "city": "Islamabad", "years_exp": 3, "raw_skills": ["JavaScript"], "resume_text": "Candidate with skills: JavaScript"}
+{"candidate_id": "C237", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Node.js", "React"], "resume_text": "Candidate with skills: Node.js, React"}
+{"candidate_id": "C238", "city": "Sukkur", "years_exp": 2, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C239", "city": "Lahore", "years_exp": 8, "raw_skills": ["SQL", "HTML"], "resume_text": "Candidate with skills: SQL, HTML"}
+{"candidate_id": "C240", "city": "Karachi", "years_exp": 6, "raw_skills": ["React", "NodeJS", "python", "SQL", "Machine Learning"], "resume_text": "Candidate with skills: React, NodeJS, python, SQL, Machine Learning"}
+{"candidate_id": "C241", "city": "Karachi", "years_exp": 5, "raw_skills": ["Machine Learning"], "resume_text": "Candidate with skills: Machine Learning"}
+{"candidate_id": "C242", "city": "Karachi", "years_exp": 6, "raw_skills": ["SQL", "CSS", "React", "HTML", "Java"], "resume_text": "Candidate with skills: SQL, CSS, React, HTML, Java"}
+{"candidate_id": "C243", "city": "Lahore", "years_exp": 7, "raw_skills": ["NodeJS"], "resume_text": "Candidate with skills: NodeJS"}
+{"candidate_id": "C244", "city": "Lahore", "years_exp": 6, "raw_skills": ["python", "SQL", "React"], "resume_text": "Candidate with skills: python, SQL, React"}
+{"candidate_id": "C245", "city": "Islamabad", "years_exp": 5, "raw_skills": ["SQL", "HTML", "python", "React", "Machine Learning"], "resume_text": "Candidate with skills: SQL, HTML, python, React, Machine Learning"}
+{"candidate_id": "C246", "city": "Karachi", "years_exp": 8, "raw_skills": ["NodeJS", "Java"], "resume_text": "Candidate with skills: NodeJS, Java"}
+{"candidate_id": "C247", "city": "Hyderabad", "years_exp": 3, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C248", "city": "Karachi", "years_exp": 2, "raw_skills": ["NodeJS", "Java", "JavaScript"], "resume_text": "Candidate with skills: NodeJS, Java, JavaScript"}
+{"candidate_id": "C249", "city": "Karachi", "years_exp": 2, "raw_skills": ["JavaScript", "Java", "CSS"], "resume_text": "Candidate with skills: JavaScript, Java, CSS"}
+{"candidate_id": "C250", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Machine Learning", "CSS", "React", "NodeJS"], "resume_text": "Candidate with skills: Machine Learning, CSS, React, NodeJS"}
+{"candidate_id": "C251", "city": "Islamabad", "years_exp": 0, "raw_skills": ["python", "Machine Learning", "CSS", "Node.js"], "resume_text": "Candidate with skills: python, Machine Learning, CSS, Node.js"}
+{"candidate_id": "C252", "city": "Sukkur", "years_exp": 7, "raw_skills": ["HTML", "python", "Node.js"], "resume_text": "Candidate with skills: HTML, python, Node.js"}
+{"candidate_id": "C253", "city": "Islamabad", "years_exp": 4, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C254", "city": "Karachi", "years_exp": 8, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C255", "city": "Sukkur", "years_exp": 3, "raw_skills": ["Machine Learning", "CSS", "HTML", "Python"], "resume_text": "Candidate with skills: Machine Learning, CSS, HTML, Python"}
+{"candidate_id": "C256", "city": "Lahore", "years_exp": 0, "raw_skills": ["CSS", "Machine Learning", "HTML"], "resume_text": "Candidate with skills: CSS, Machine Learning, HTML"}
+{"candidate_id": "C257", "city": "Karachi", "years_exp": 3, "raw_skills": ["python", "NodeJS", "React", "Java"], "resume_text": "Candidate with skills: python, NodeJS, React, Java"}
+{"candidate_id": "C258", "city": "Islamabad", "years_exp": 5, "raw_skills": ["Machine Learning", "HTML", "CSS", "Java"], "resume_text": "Candidate with skills: Machine Learning, HTML, CSS, Java"}
+{"candidate_id": "C259", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["SQL", "React", "NodeJS"], "resume_text": "Candidate with skills: SQL, React, NodeJS"}
+{"candidate_id": "C260", "city": "Hyderabad", "years_exp": 6, "raw_skills": ["python", "NodeJS", "React"], "resume_text": "Candidate with skills: python, NodeJS, React"}
+{"candidate_id": "C261", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Node.js", "CSS", "Java"], "resume_text": "Candidate with skills: Node.js, CSS, Java"}
+{"candidate_id": "C262", "city": "Sukkur", "years_exp": 2, "raw_skills": ["React", "Java", "NodeJS", "Node.js", "HTML"], "resume_text": "Candidate with skills: React, Java, NodeJS, Node.js, HTML"}
+{"candidate_id": "C263", "city": "Islamabad", "years_exp": 2, "raw_skills": ["python", "Node.js", "HTML", "SQL", "NodeJS"], "resume_text": "Candidate with skills: python, Node.js, HTML, SQL, NodeJS"}
+{"candidate_id": "C264", "city": "Islamabad", "years_exp": 4, "raw_skills": ["python", "SQL", "HTML", "NodeJS", "Python"], "resume_text": "Candidate with skills: python, SQL, HTML, NodeJS, Python"}
+{"candidate_id": "C265", "city": "Sukkur", "years_exp": 3, "raw_skills": ["JavaScript", "NodeJS"], "resume_text": "Candidate with skills: JavaScript, NodeJS"}
+{"candidate_id": "C266", "city": "Karachi", "years_exp": 4, "raw_skills": ["Java", "React"], "resume_text": "Candidate with skills: Java, React"}
+{"candidate_id": "C267", "city": "Hyderabad", "years_exp": 8, "raw_skills": ["HTML"], "resume_text": "Candidate with skills: HTML"}
+{"candidate_id": "C268", "city": "Islamabad", "years_exp": 2, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C269", "city": "Hyderabad", "years_exp": 2, "raw_skills": ["SQL", "Java", "CSS", "HTML", "React"], "resume_text": "Candidate with skills: SQL, Java, CSS, HTML, React"}
+{"candidate_id": "C270", "city": "Sukkur", "years_exp": 4, "raw_skills": ["Python", "SQL", "NodeJS", "JavaScript"], "resume_text": "Candidate with skills: Python, SQL, NodeJS, JavaScript"}
+{"candidate_id": "C271", "city": "Sukkur", "years_exp": 3, "raw_skills": ["JavaScript", "HTML", "React", "Node.js"], "resume_text": "Candidate with skills: JavaScript, HTML, React, Node.js"}
+{"candidate_id": "C272", "city": "Sukkur", "years_exp": 4, "raw_skills": ["React", "CSS", "Machine Learning"], "resume_text": "Candidate with skills: React, CSS, Machine Learning"}
+{"candidate_id": "C273", "city": "Lahore", "years_exp": 2, "raw_skills": ["HTML", "React", "SQL", "Java"], "resume_text": "Candidate with skills: HTML, React, SQL, Java"}
+{"candidate_id": "C274", "city": "Hyderabad", "years_exp": 1, "raw_skills": ["Python", "Machine Learning", "NodeJS"], "resume_text": "Candidate with skills: Python, Machine Learning, NodeJS"}
+{"candidate_id": "C275", "city": "Sukkur", "years_exp": 8, "raw_skills": ["python", "Node.js", "React", "Java", "Machine Learning"], "resume_text": "Candidate with skills: python, Node.js, React, Java, Machine Learning"}
+{"candidate_id": "C276", "city": "Lahore", "years_exp": 7, "raw_skills": ["SQL", "python"], "resume_text": "Candidate with skills: SQL, python"}
+{"candidate_id": "C277", "city": "Sukkur", "years_exp": 8, "raw_skills": ["Python", "SQL", "React"], "resume_text": "Candidate with skills: Python, SQL, React"}
+{"candidate_id": "C278", "city": "Islamabad", "years_exp": 3, "raw_skills": ["JavaScript", "SQL", "python"], "resume_text": "Candidate with skills: JavaScript, SQL, python"}
+{"candidate_id": "C279", "city": "Karachi", "years_exp": 5, "raw_skills": ["NodeJS"], "resume_text": "Candidate with skills: NodeJS"}
+{"candidate_id": "C280", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Java", "Python"], "resume_text": "Candidate with skills: Java, Python"}
+{"candidate_id": "C281", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["Machine Learning", "React"], "resume_text": "Candidate with skills: Machine Learning, React"}
+{"candidate_id": "C282", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C283", "city": "Hyderabad", "years_exp": 6, "raw_skills": ["HTML", "CSS"], "resume_text": "Candidate with skills: HTML, CSS"}
+{"candidate_id": "C284", "city": "Lahore", "years_exp": 4, "raw_skills": ["Node.js"], "resume_text": "Candidate with skills: Node.js"}
+{"candidate_id": "C285", "city": "Lahore", "years_exp": 6, "raw_skills": ["Python"], "resume_text": "Candidate with skills: Python"}
+{"candidate_id": "C286", "city": "Hyderabad", "years_exp": 0, "raw_skills": ["Machine Learning", "python", "CSS", "React", "Node.js"], "resume_text": "Candidate with skills: Machine Learning, python, CSS, React, Node.js"}
+{"candidate_id": "C287", "city": "Karachi", "years_exp": 5, "raw_skills": ["CSS", "JavaScript", "Java", "Node.js", "React"], "resume_text": "Candidate with skills: CSS, JavaScript, Java, Node.js, React"}
+{"candidate_id": "C288", "city": "Lahore", "years_exp": 1, "raw_skills": ["CSS", "SQL"], "resume_text": "Candidate with skills: CSS, SQL"}
+{"candidate_id": "C289", "city": "Sukkur", "years_exp": 0, "raw_skills": ["NodeJS", "python", "HTML", "Python", "JavaScript"], "resume_text": "Candidate with skills: NodeJS, python, HTML, Python, JavaScript"}
+{"candidate_id": "C290", "city": "Karachi", "years_exp": 5, "raw_skills": ["NodeJS", "Node.js", "Python", "React"], "resume_text": "Candidate with skills: NodeJS, Node.js, Python, React"}
+{"candidate_id": "C291", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["React", "python"], "resume_text": "Candidate with skills: React, python"}
+{"candidate_id": "C292", "city": "Hyderabad", "years_exp": 5, "raw_skills": ["Python", "NodeJS"], "resume_text": "Candidate with skills: Python, NodeJS"}
+{"candidate_id": "C293", "city": "Sukkur", "years_exp": 2, "raw_skills": ["React", "Machine Learning"], "resume_text": "Candidate with skills: React, Machine Learning"}
+{"candidate_id": "C294", "city": "Karachi", "years_exp": 4, "raw_skills": ["python", "Machine Learning"], "resume_text": "Candidate with skills: python, Machine Learning"}
+{"candidate_id": "C295", "city": "Karachi", "years_exp": 5, "raw_skills": ["Python", "JavaScript"], "resume_text": "Candidate with skills: Python, JavaScript"}
+{"candidate_id": "C296", "city": "Sukkur", "years_exp": 4, "raw_skills": ["HTML", "SQL", "React"], "resume_text": "Candidate with skills: HTML, SQL, React"}
+{"candidate_id": "C297", "city": "Lahore", "years_exp": 4, "raw_skills": ["React"], "resume_text": "Candidate with skills: React"}
+{"candidate_id": "C298", "city": "Karachi", "years_exp": 5, "raw_skills": ["Python", "NodeJS", "Node.js"], "resume_text": "Candidate with skills: Python, NodeJS, Node.js"}
+{"candidate_id": "C299", "city": "Lahore", "years_exp": 7, "raw_skills": ["SQL", "Machine Learning", "React", "NodeJS"], "resume_text": "Candidate with skills: SQL, Machine Learning, React, NodeJS"}
+{"candidate_id": "C300", "city": "Sukkur", "years_exp": 1, "raw_skills": ["NodeJS", "HTML", "Node.js", "python"], "resume_text": "Candidate with skills: NodeJS, HTML, Node.js, python"}
